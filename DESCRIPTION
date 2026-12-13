@@ -1,0 +1,37 @@
+Package: hcond
+Title: Per-Group Conditional Engine for Hierarchical Models
+Version: 0.1.0
+Authors@R: c(
+    person("Aidan D", "Bindoff", , "aidan.bindoff@utas.edu.au", role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0002-0943-2702")),
+    person("Authors of the bundled Rust crates", role = "cph",
+           comment = "see inst/AUTHORS")
+  )
+Description: Given posterior draws of the hyperparameters of a hierarchical
+    model with one grouping factor and a scalar random intercept, computes for
+    every draw and group the conditional distribution of that group's random
+    effect: its mode and curvature (safeguarded Newton), its marginal
+    likelihood and leave-one-out downdates (adaptive Gauss-Hermite
+    quadrature), conditional means, variances and exceedance probabilities,
+    and exact conditional draws (adaptive rejection sampling). The quadrature
+    follows Naylor and Smith (1982) <doi:10.2307/2347995> and the sampler
+    Gilks and Wild (1992) <doi:10.2307/2347565>. Families:
+    Bernoulli-logit, binomial-logit, Poisson-log and Gaussian-identity. The
+    engine is written in 'Rust' and is the shared backend for 'rbloo' and the
+    Rao-Blackwellised random-effect summaries in 'fibr'.
+License: MIT + file LICENSE
+URL: https://github.com/ABindoff/hcond
+BugReports: https://github.com/ABindoff/hcond/issues
+Copyright: Aidan D Bindoff, and the authors of the bundled Rust crates;
+    see inst/AUTHORS.
+Encoding: UTF-8
+Language: en-GB
+Roxygen: list(markdown = TRUE)
+Config/rextendr/version: 0.5.0
+SystemRequirements: Cargo (Rust's package manager), rustc >= 1.80.0
+Depends:
+    R (>= 4.2)
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.0.0

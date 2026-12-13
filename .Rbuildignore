@@ -1,0 +1,17 @@
+^.*\.Rproj$
+^\.Rproj\.user$
+^src/rust/target$
+^src/rust/vendor$
+^NOTES_.*\.md$
+^\.positai$
+^\.claude$
+^src/.*\.(o|so|dll)$
+^src/Makevars$
+^src/Makevars\.win$
+^src/\.cargo$
+^\.Rhistory$
+^cran-comments\.md$
+^CRAN-SUBMISSION$
+^\.github$
+^\.gitignore$
+^\.gitattributes$

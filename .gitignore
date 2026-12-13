@@ -1,0 +1,15 @@
+.Rproj.user/
+.Rhistory
+.RData
+*.Rproj
+src/*.o
+src/*.so
+src/*.dll
+src/Makevars
+src/Makevars.win
+src/vendor/
+src/rust/target/
+src/rust/vendor/
+src/.cargo/
+# internal process notes (kept locally)
+NOTES_*.md

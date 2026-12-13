@@ -1,0 +1,31 @@
+hcond bundles the source of the following Rust crates (src/rust/vendor.tar.xz),
+which are compiled into the package. Each is the copyright of its authors and
+is distributed under the licence shown; the full licence texts are in each
+crate's directory inside the tarball. Where a crate lists no individual
+authors, its copyright holders are the contributors to the repository given.
+
+Crate              Version  Licence                              Authors / repository
+-----------------  -------  -----------------------------------  ------------------------------------------------
+crossbeam-deque    0.8.8    MIT OR Apache-2.0                    The Crossbeam Project Developers (https://github.com/crossbeam-rs/crossbeam)
+crossbeam-epoch    0.9.21   MIT OR Apache-2.0                    The Crossbeam Project Developers (https://github.com/crossbeam-rs/crossbeam)
+crossbeam-utils    0.8.23   MIT OR Apache-2.0                    The Crossbeam Project Developers (https://github.com/crossbeam-rs/crossbeam)
+either             1.19.0   MIT OR Apache-2.0                    bluss and the either contributors (https://github.com/rayon-rs/either)
+extendr-api        0.9.0    MIT                                  The extendr developers (https://github.com/extendr/extendr)
+extendr-ffi        0.9.0    MIT                                  The extendr developers (https://github.com/extendr/extendr)
+extendr-macros     0.9.0    MIT                                  The extendr developers (https://github.com/extendr/extendr)
+lazy_static        1.5.1    MIT OR Apache-2.0                    Marvin Löbel
+once_cell          1.21.4   MIT OR Apache-2.0                    Aleksey Kladov
+paste              1.0.15   MIT OR Apache-2.0                    David Tolnay
+ppv-lite86         0.2.21   MIT OR Apache-2.0                    The CryptoCorrosion Contributors
+proc-macro2        1.0.107  MIT OR Apache-2.0                    David Tolnay, Alex Crichton
+quote              1.0.47   MIT OR Apache-2.0                    David Tolnay
+rand_chacha        0.3.1    MIT OR Apache-2.0                    The Rand Project Developers, The Rust Project Developers, The CryptoCorrosion Contributors
+rand_core          0.6.4    MIT OR Apache-2.0                    The Rand Project Developers, The Rust Project Developers
+rayon              1.12.0   MIT OR Apache-2.0                    The Rust Project Developers and Rayon contributors (https://github.com/rayon-rs/rayon)
+rayon-core         1.13.0   MIT OR Apache-2.0                    The Rust Project Developers and Rayon contributors (https://github.com/rayon-rs/rayon)
+readonly           0.2.14   MIT OR Apache-2.0                    David Tolnay
+syn                2.0.119  MIT OR Apache-2.0                    David Tolnay
+syn                3.0.10   MIT OR Apache-2.0                    David Tolnay
+unicode-ident      1.0.27   (MIT OR Apache-2.0) AND Unicode-3.0  David Tolnay; Unicode data copyright Unicode, Inc.
+zerocopy           0.8.63   BSD-2-Clause OR Apache-2.0 OR MIT    The Fuchsia Authors / Google LLC (https://github.com/google/zerocopy)
+zerocopy-derive    0.8.63   BSD-2-Clause OR Apache-2.0 OR MIT    The Fuchsia Authors / Google LLC (https://github.com/google/zerocopy)
