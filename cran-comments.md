@@ -10,7 +10,8 @@ submitted after hcond) and for 'fibr'.
 * Local: Windows 11, R 4.6.1, Rtools45, cargo/rustc 1.95.0.
   `R CMD check --as-cran` with `CARGO_NET_OFFLINE=true`.
 * win-builder: R-devel. <RESULT PENDING>
-* R-hub (Linux, macOS): <NOT YET RUN: needs the package on GitHub>
+* R-hub v2 (GitHub Actions), all R-devel: Linux (gcc), Ubuntu (clang),
+  macOS arm64, Windows (rustc 1.100.1): Status OK on each.
 
 ## R CMD check results
 
